@@ -1,7 +1,28 @@
-##############
 Documentation
 ##############
-The Nano Util Board is a module designed to connect either temperature sensors, |i2c| via an RJ45 port or a pulsed voltage source (e.g. in order to count activity of a source) to an [RefArduino]_ Arduino Nano.
+The Nano Util Board is a module designed to connect either temperature sensors, |i2c| via an RJ45 port or a pulsed voltage source (e.g. in order to count activity of a source) to an Arduino Nano_.
 
-[RefArduino] https://store.arduino.cc/products/arduino-nano
-|i2c| replace::*$\\text{I}^2\\text{C}$*
+Usage
+======
+The PCB contains the electronics to accommodate all use cases. Additionally to special ports for each use case one can also use jumper cables to connect input devices. Additionally all Arduino Pins are doubled as pins on two headers.
+
+As the A4 and A5 pins of the Arduino are used for for |i2c| and the NTC readout a ``Usage Selection`` pin header is implemented. Using jumpers one can connect the pins manually. It is not advised to connect |i2c| and NTC readout simultaneously.
+All use cases require a different type of software to be uploaded to the Arduino. All Arduino and matching python programs can be downloaded from irradcontrol_ and basil_.
+
+Temperature Readout
+^^^^^^^^^^^^^^^^^^^^^^
+Each of the Arduino's 8 pins (A0-A7) which are connected to the multiplexed ADC can be used to read out an NTC using a voltage divider configuration supplied by the Arduino's 3V3 pin. In order to set this up one has to connect the ADC's voltage reference to 3V3 via a jumper. A picture of the jumper configuration needed is shown in FIGURE. Setup and control is done using ``Python``. 
+
+Communication via |i2c|
+^^^^^^^^^^^^^^^^^^^^^^^^^
+Communication via |i2c| is realized with the A4 and A5 pin which act as **data channel** and **clock**, respectively. An RJ45 port can be used to connect the module to an external micro controller. The pins are connected as labelled on the PCB and shown in FIGURE.
+
+Frequency Counting
+^^^^^^^^^^^^^^^^^^^^^
+In order to count the frequency voltage pulses one can connect the source to a LEMO connection or pin header with signal and ground. The Arduino Pin servicing as an input is a high-impedance pin which acts as having a 100 MΩ resistor in serial in front of the pin. There is no need to place any jumpers to use this mode.
+
+
+.. _Nano: https://store.arduino.cc/products/arduino-nano
+.. _irradcontrol: https://github.com/cyclotron-bonn/irrad_control
+.. _basil: https://github.com/SiLab-Bonn/basil
+.. |i2c| replace:: $\\text{I}^2\\text{C}$
