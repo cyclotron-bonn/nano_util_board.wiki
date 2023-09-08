@@ -1,0 +1,1 @@
+Any setup requires some software to be used. On the one hand the Arduino has to be programmed with a ``.ino script`` and receiving data from it and/or controlling it is done via ``.py scripts`` and the command line.
