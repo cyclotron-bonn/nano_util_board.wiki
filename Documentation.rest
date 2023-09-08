@@ -1,7 +1,3 @@
-Documentation
-##############
-The Nano Util Board is a module designed to connect either temperature sensors, |i2c| via an RJ45 port or a pulsed voltage source (e.g. in order to count activity of a source) to an Arduino Nano_.
-
 Usage
 ======
 The PCB contains the electronics to accommodate all use cases. Additionally to special ports for each use case one can also use jumper cables to connect input devices. Additionally all Arduino Pins are doubled as pins on two headers.
