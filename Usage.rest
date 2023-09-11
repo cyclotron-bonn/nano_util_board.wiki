@@ -20,4 +20,4 @@ In order to count the frequency voltage pulses one can connect the source to a L
 .. _Nano: https://store.arduino.cc/products/arduino-nano
 .. _irradcontrol: https://github.com/cyclotron-bonn/irrad_control
 .. _basil: https://github.com/SiLab-Bonn/basil
-.. |i2c| replace:: $I^2C$
+.. |i2c| replace:: I\ :sup:`2`\ C
