@@ -3,20 +3,20 @@ The PCB contains the electronics to accommodate all use cases. NTCs can be conne
 As the A4 and A5 pins of the Arduino are used for for |i2c| and the NTC readout a ``Usage Selection`` pin header is implemented. Using jumpers one can connect the pins manually. Don't connect |i2c| and NTC readout at the same time - it might damage your devices and there is no software being able to handle both.
 All use cases require a different type of software to be uploaded to the Arduino. All Arduino and matching python scripts can be downloaded from irradcontrol_ and basil_.
 
-![Nano_util_board_v1_0_Birdeye](https://github.com/cyclotron-bonn/nano_util_board/assets/94974239/bb9b9858-5141-4df0-9288-8408096df027)
-
 Temperature Readout
 ^^^^^^^^^^^^^^^^^^^^^^
-Each of the Arduino's 8 pins (A0-A7) which are connected to the multiplexed ADC can be used to read out an NTC using a voltage divider configuration supplied by the Arduino's 3V3 pin. In order to set this up one has to connect the ADC's voltage reference to 3V3 via a jumper. A picture of the jumper configuration needed is shown in FIGURE. Setup and control is done using ``Python``. 
+Each of the Arduino's 8 pins (A0-A7) which are connected to the multiplexed ADC can be used to read out an NTC using a voltage divider configuration supplied by the Arduino's 3V3 pin. In order to set this up one has to connect the ADC's voltage reference to 3V3 via a jumper. Connect *NTC4* to *A4* and *NTC5* to *A5* using the `Usage Selection``. Setup and control is done with ``Python``. 
 
 Communication via |i2c|
 ^^^^^^^^^^^^^^^^^^^^^^^^^
-Communication via |i2c| is realized with the A4 and A5 pin which act as **data channel** and **clock**, respectively. An RJ45 port can be used to connect the module to an external micro controller. The pins are connected as labelled on the PCB and shown in FIGURE.
+Communication via |i2c| is realized with the A4 and A5 pin which act as **data channel** and **clock**, respectively. An RJ45 port can be used to connect the module to an external micro controller. Connect *SDA* to *A4* and *SCL* to *A5* using the `Usage Selection``.
 
 Frequency Counting
 ^^^^^^^^^^^^^^^^^^^^^
 In order to count the frequency voltage pulses one can connect the source to a LEMO connection or pin header with signal and ground. The Arduino Pin servicing as an input is a high-impedance pin which acts as having a 100 MΩ resistor in serial in front of the pin. There is no need to place any jumpers to use this mode. 
 
+.. image:: https://github.com/cyclotron-bonn/nano_util_board/assets/94974239/30cf6fa2-0da4-4c23-9590-a8657594cd11
+    :width: 10px
 
 
 .. _Nano: https://store.arduino.cc/products/arduino-nano
