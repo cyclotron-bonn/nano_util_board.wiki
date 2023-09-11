@@ -1,9 +1,11 @@
-The PCB contains the electronics to accommodate all use cases. Additionally to special ports for each use case one can also use jumper cables to connect input devices. Additionally all Arduino Pins are doubled as pins on two headers.
+The PCB contains the electronics to accommodate all use cases. NTCs can be connected via MOLEX, |i2c| established via RJ45 and Frequency Counting via a LEMO pin. Additionally all pins are realised using Pin Headers. Every Arduino Pin is also duplicated using Pin Headers.
 
 As the A4 and A5 pins of the Arduino are used for for |i2c| and the NTC readout a ``Usage Selection`` pin header is implemented. Using jumpers one can connect the pins manually. Don't connect |i2c| and NTC readout at the same time - it might damage your devices and there is no software being able to handle both.
 All use cases require a different type of software to be uploaded to the Arduino. All Arduino and matching python scripts can be downloaded from irradcontrol_ and basil_.
 
 Temperature Readout
+![Nano_util_board_v1_0_Birdeye](https://github.com/cyclotron-bonn/nano_util_board/assets/94974239/1de0ab1a-b801-4a4d-9bb4-2f094616678c)
+
 ^^^^^^^^^^^^^^^^^^^^^^
 Each of the Arduino's 8 pins (A0-A7) which are connected to the multiplexed ADC can be used to read out an NTC using a voltage divider configuration supplied by the Arduino's 3V3 pin. In order to set this up one has to connect the ADC's voltage reference to 3V3 via a jumper. A picture of the jumper configuration needed is shown in FIGURE. Setup and control is done using ``Python``. 
 
