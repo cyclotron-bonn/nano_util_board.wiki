@@ -1,7 +1,7 @@
 The PCB contains the electronics to accommodate all use cases. Additionally to special ports for each use case one can also use jumper cables to connect input devices. Additionally all Arduino Pins are doubled as pins on two headers.
 
-As the A4 and A5 pins of the Arduino are used for for |i2c| and the NTC readout a ``Usage Selection`` pin header is implemented. Using jumpers one can connect the pins manually. It is not advised to connect |i2c| and NTC readout simultaneously.
-All use cases require a different type of software to be uploaded to the Arduino. All Arduino and matching python programs can be downloaded from irradcontrol_ and basil_.
+As the A4 and A5 pins of the Arduino are used for for |i2c| and the NTC readout a ``Usage Selection`` pin header is implemented. Using jumpers one can connect the pins manually. Don't connect |i2c| and NTC readout at the same time - it might damage your devices and there is no software being able to handle both.
+All use cases require a different type of software to be uploaded to the Arduino. All Arduino and matching python scripts can be downloaded from irradcontrol_ and basil_.
 
 Temperature Readout
 ^^^^^^^^^^^^^^^^^^^^^^
