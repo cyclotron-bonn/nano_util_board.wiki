@@ -13,10 +13,11 @@ Communication via |i2c| is realized with the A4 and A5 pin which act as **data c
 
 Frequency Counting
 ^^^^^^^^^^^^^^^^^^^^^
-In order to count the frequency voltage pulses one can connect the source to a LEMO connection or pin header with signal and ground. The Arduino Pin servicing as an input is a high-impedance pin which acts as having a 100 MΩ resistor in serial in front of the pin. There is no need to place any jumpers to use this mode.
+In order to count the frequency voltage pulses one can connect the source to a LEMO connection or pin header with signal and ground. The Arduino Pin servicing as an input is a high-impedance pin which acts as having a 100 MΩ resistor in serial in front of the pin. There is no need to place any jumpers to use this mode. 
+
 
 
 .. _Nano: https://store.arduino.cc/products/arduino-nano
 .. _irradcontrol: https://github.com/cyclotron-bonn/irrad_control
 .. _basil: https://github.com/SiLab-Bonn/basil
-.. |i2c| replace:: $\\text{I}^2\\text{C}$
+.. |i2c| replace:: $I^2C$
