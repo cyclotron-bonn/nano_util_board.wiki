@@ -1,7 +1,7 @@
 The PCB contains the electronics to accommodate all use cases. NTCs can be connected via MOLEX, |i2c| established via RJ45 and Frequency Counting via a LEMO pin. Additionally all pins are realised using Pin Headers. Every Arduino Pin is also duplicated using Pin Headers.
 
 As the A4 and A5 pins of the Arduino are used for for |i2c| and the NTC readout a ``Usage Selection`` pin header is implemented. Using jumpers one can connect the pins manually. Don't connect |i2c| and NTC readout at the same time - it might damage your devices and there is no software being able to handle both.
-All use cases require a different type of software to be uploaded to the Arduino. All Arduino and matching python scripts can be downloaded from irradcontrol_ and basil_.
+All use cases require a different type of software to be uploaded to the Arduino. All Arduino and matching python scripts can be downloaded from `cyclotron-bonn/irradcontrol <https://github.com/cyclotron-bonn/irrad_control>`_ and basil_.
 
 .. image:: https://github.com/cyclotron-bonn/nano_util_board/assets/94974239/30cf6fa2-0da4-4c23-9590-a8657594cd11
     :width: 10px
