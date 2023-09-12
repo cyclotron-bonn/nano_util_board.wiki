@@ -4,3 +4,4 @@ The Nano Util Board is a module designed to connect either temperature sensors, 
 .. _irradcontrol: https://github.com/cyclotron-bonn/irrad_control
 .. _basil: https://github.com/SiLab-Bonn/basil
 .. |i2c| replace:: I\ :sup:`2`\ C
+![Nano_util_board_v1_0_Birdeye](https://github.com/cyclotron-bonn/nano_util_board/assets/94974239/864ca194-0b4d-4e2c-805d-c467025cadbf)
