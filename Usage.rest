@@ -9,7 +9,7 @@ Each of the Arduino's 8 pins (A0-A7) which are connected to the multiplexed ADC 
 
 Communication via |i2c|
 ^^^^^^^^^^^^^^^^^^^^^^^^^
-Communication via |i2c| is realized with the A4 and A5 pin which act as **data channel** and **clock**, respectively. An RJ45 port can be used to connect the module to an external micro controller. Connect *SDA* to *A4* and *SCL* to *A5* using the `Usage Selection``.
+The on-board Arduino can be used to translate any incoming Serial message to |i2c| and vice versa. Communication via |i2c| is realized with the A4 and A5 pin which act as **data channel** and **clock**, respectively. An RJ45 port can be used to connect the module to an external micro controller. Connect *SDA* to *A4* and *SCL* to *A5* using the `Usage Selection``.
 
 Frequency Counting
 ^^^^^^^^^^^^^^^^^^^^^
