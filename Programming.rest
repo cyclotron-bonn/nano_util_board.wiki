@@ -1,14 +1,32 @@
-Any setup requires some software for the Arduino and the controlling PC. Any ``.ino`` and ``.py`` files can be downloaded_ from GitHub repository ``cyclotron-bonn/irrad_control/irrad_control/devices/arduino``. Each folder contains a ``.py`` file and another subfolder with a ``.ino`` file. Execute the ``.py`` file via a terminal and upload the ``.ino`` file to the Arduino.
+Any setup requires some software for the Arduino and the controlling PC. Any ``.ino`` and ``.py`` files can be downloaded_ from GitHub repository ``cyclotron-bonn/irrad_control/irrad_control/devices/arduino``. Each folder contains a ``.py`` file and another subfolder with a ``.ino`` file. Import the ``.py`` file into your script or use the functions directly via a terminal and upload the ``.ino`` file to the Arduino.
 
 .. _downloaded: https://github.com/cyclotron-bonn/irrad_control/tree/main/irrad_control/devices/arduino
 
 Temperature Readout
 ^^^^^^^^^^^^^^^^^^^^
 Choose the ``ntc_readout`` folder and set up the devices according to the introduction. Make sure to choose the correct PCB setup.
-Using a terminal and e.g. ``iPython`` one can include the ``.py`` and 
+In order to read temperatures from any single or list of sensors use::
+
+   get_temps(sensor):
+   """Gets temperature of sensor where 0 <= sensor <= 7 is the physical pin number of the sensor on
+        the Arduino analog pin. Can also be a list of ints."""
+
+To increase accuracy it is possible to take multiple samples::
+
+   n_samples(n_samples):
+   """Set the amount of samples to take"""
+
+Reading the current setting is done using the same method without input::
+
+   n_samples():
+   """Returns the current number of n_samples"""
+
+Sampling is done on the IC itself.
 
 Communication via |i2c|
 ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+
 
 Frequency Counting
 ^^^^^^^^^^^^^^^^^^^^
