@@ -1,5 +1,6 @@
-Any setup requires some software for the Arduino and the controlling PC. Any ``.ino`` and ``.py`` files can be downloaded_ from GitHub repository ``cyclotron-bonn/irrad_control/irrad_control/devices/arduino``. Each folder contains a ``.py`` file and another subfolder with a ``.ino`` file. Import the ``.py`` file into your script or use the functions directly via a terminal and upload the ``.ino`` file to the Arduino. Any communication with the Arduino is done via Serial using the library ``cyclotron-bonn/irrad_control/irrad_control/devices/arduino/arduino_serial.py``.
+Any setup requires some software for the Arduino and the controlling PC. Any ``.ino`` and ``.py`` files can be downloaded_ from GitHub repository ``cyclotron-bonn/irrad_control/irrad_control/devices/arduino``. Each folder contains a ``.py`` file and another subfolder with a ``.ino`` file. Import the ``.py`` file into your script or use the functions directly via a terminal and upload the ``.ino`` file to the Arduino. Any communication with the Arduino is done via Serial using the library ``cyclotron-bonn/irrad_control/irrad_control/devices/arduino/arduino_serial.py``. Additionally, code for the NTC readout can be found on basil_ repository.
 
+.. _basil: https://github.com/SiLab-Bonn/basil/tree/master/examples
 .. _downloaded: https://github.com/cyclotron-bonn/irrad_control/tree/main/irrad_control/devices/arduino
 
 Temperature Readout
@@ -140,5 +141,4 @@ One can also read the frequency of hits using::
 
 
 .. _irradcontrol: https://github.com/cyclotron-bonn/irrad_control
-.. _basil: https://github.com/SiLab-Bonn/basil
 .. |i2c| replace:: I\ :sup:`2`\ C
