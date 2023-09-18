@@ -3,7 +3,7 @@ The PCB contains the electronics to accommodate all use cases. NTCs can be conne
 As the A4 and A5 pins of the Arduino are used for for |i2c| and the NTC readout a ``Usage Selection`` pin header is implemented. Using jumpers one can connect the pins manually. Don't connect |i2c| and NTC readout at the same time - it might damage your devices and there is no software being able to handle both.
 All use cases require a different type of software to be uploaded to the Arduino. All Arduino and matching python scripts can be downloaded from `cyclotron-bonn/irradcontrol <https://github.com/cyclotron-bonn/irrad_control>`_.
 
-.. image:: https://github.com/cyclotron-bonn/nano_util_board/assets/94974239/650d2aec-9f37-48dd-a6e0-2087f9474bcb
+.. image:: https://github.com/cyclotron-bonn/nano_util_board/blob/main/assets/Nano_util_board_v1_0_Topside_marked.JPG
     :width: 10px
 
 Temperature Readout
